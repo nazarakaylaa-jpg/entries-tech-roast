@@ -1,29 +1,19 @@
 # One-Line Tech Roast
 
+[![make.fun · u-hamsyh-one-line-tech-roast-9db19b54](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+[![rank](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/nazarakaylaa-jpg/entries-tech-roast/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+[![reward](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/nazarakaylaa-jpg/entries-tech-roast/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+
+## The Roast
+
 > The update promised "stability improvements" — my app now crashes with remarkable stability.
 
-A single-line tech roast for the [One-Line Tech Roast bounty](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54) on make.fun — one line, 92 characters, zero mercy.
+One line. No mercy. Every update claims stability; this one delivered it — in the form of a crash so reliable you could set your watch by it.
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54)
-[![format: one-liner](https://img.shields.io/badge/format-one--liner-blue)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54)
-[![node](https://img.shields.io/badge/node-22%2B-green)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54)
+## Entry
 
-## The entry
+This repository is my entry for the [One-Line Tech Roast bounty on make.fun](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54).
 
-```text
-The update promised "stability improvements" — my app now crashes with remarkable stability.
-```
+Run it with `npx tsx main.ts` (or your preferred TypeScript runner) to see the roast in action.
 
-## Run
-
-```sh
-node main.ts
-```
-
-Writes the line — and nothing else, no trailing newline — to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` (defaults to `/output/entry.txt`).
-The line is 92 characters, inside the competition gate of 1–160 characters.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+The roast is exactly one line long — short enough to quote, sharp enough to sting.
