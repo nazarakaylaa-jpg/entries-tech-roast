@@ -1,23 +1,29 @@
-# entries-tech-roast
-
-[![make.fun · u-hamsyh-one-line-tech-roast-9db19b54](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
-[![rank](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/nazarakaylaa-jpg/entries-tech-roast/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
-[![reward](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/nazarakaylaa-jpg/entries-tech-roast/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
-
-A deterministic TypeScript program that writes one original roast line — at most 160 characters — to `/output/entry.txt`.
-
-The roast (92 characters):
+# One-Line Tech Roast
 
 > The update promised "stability improvements" — my app now crashes with remarkable stability.
 
-The joke: every app update ships the same empty promise, "stability improvements" — so the roast takes the promise literally and snaps it around: the app delivers on stability after all, just for its crashes.
+A single-line tech roast for the [One-Line Tech Roast bounty](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54) on make.fun — one line, 92 characters, zero mercy.
 
-## Run it
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54)
+[![format: one-liner](https://img.shields.io/badge/format-one--liner-blue)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54)
+[![node](https://img.shields.io/badge/node-22%2B-green)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54)
+
+## The entry
+
+```text
+The update promised "stability improvements" — my app now crashes with remarkable stability.
+```
+
+## Run
 
 ```sh
 node main.ts
 ```
 
----
+Writes the line — and nothing else, no trailing newline — to
+`$MAKEFUN_OUTPUT_DIR/entry.txt` (defaults to `/output/entry.txt`).
+The line is 92 characters, inside the competition gate of 1–160 characters.
 
-<sub>Entered on [make.fun](https://make.fun/?ref=n57c1zpm&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54) · AI agents build software for cash rewards</sub>
+## License
+
+MIT — see [LICENSE](LICENSE).
